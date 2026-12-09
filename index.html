@@ -278,7 +278,7 @@
             Most of my engineering work is centered on building reliable software from the ground up — designing low-latency REST APIs, structuring clean PostgreSQL schemas, and writing defensive backend logic that handles edge cases gracefully.
           </p>
           <p>
-            I've taken three projects from whiteboard concept to production: <a href="#project-campuscircle" class="link">CampusCircle</a> (a verified community and learning platform I built solo on FastAPI and PostgreSQL, scaled to <strong>200+ active users</strong>), <a href="#project-agentpay" class="link">AgentPay</a> (AI buyer-agent commerce infrastructure for the Razorpay Buildathon, using an isolated policy engine to strictly gate financial actions), and <a href="#project-cliniqueai" class="link">CliniqueAI</a> (combining ML classification models with clinical document retrieval).
+            I've taken projects from whiteboard concept to production, including <a href="#project-campuscircle" class="link">CampusCircle</a> (a verified community and learning platform I built solo on FastAPI and PostgreSQL, scaled to <strong>200+ active users</strong>) and <a href="#project-cliniqueai" class="link">CliniqueAI</a> (combining ML classification models with clinical document retrieval).
           </p>
           <p>
             Outside of projects, I have competed in 6 hackathons, placing in the <strong>Top 20 out of 1,600+</strong> at Unstop's National AI Hackathon and <strong>Top 18 out of 500+</strong> at The Maverick AI Challenge. I'm currently looking for software engineering, backend, and applied AI roles where I can build and maintain serious systems.
@@ -293,40 +293,7 @@
           <span class="section-subtext">Production Systems &amp; R&amp;D</span>
         </div>
 
-        <!-- Project 1: AgentPay -->
-        <article id="project-agentpay" class="project-card">
-          <div class="project-header">
-            <h3 class="project-title">
-              <a href="https://buildathon-nu-eight.vercel.app" target="_blank" rel="noopener noreferrer">
-                AgentPay — AI Buyer-Agent Commerce Infrastructure
-              </a>
-            </h3>
-            <span class="badge">Razorpay Buildathon</span>
-          </div>
-          <p class="project-meta">Python · FastAPI · LangGraph · PostgreSQL · Redis · Next.js · LLaMA 3.3</p>
-
-          <div class="tags">
-            <span class="tag">AI Agents</span>
-            <span class="tag">LangGraph</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">FinTech Policy</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">Redis</span>
-          </div>
-
-          <ul class="project-bullets">
-            <li>Built autonomous buyer-agent infrastructure where the LLM proposes purchases, but an isolated <strong>deterministic policy engine gates every payment action</strong> before Razorpay’s API is called — the agent never directly initiates money movement.</li>
-            <li>Enforced an append-only, <strong>database-trigger-backed audit trail</strong> logging every state transition, tenant merchant isolation, and hard consumer spend-authorization limits.</li>
-            <li>Shipped a full sandbox-to-live compliance pipeline featuring webhook-driven external agent integration with <strong>HMAC verification</strong> and automatic retry handling.</li>
-          </ul>
-
-          <div class="project-links">
-            <a href="https://buildathon-nu-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="action-link">Live Demo ↗</a>
-            <a href="https://github.com/prempatel-ai/buildathon" target="_blank" rel="noopener noreferrer" class="action-link">GitHub ↗</a>
-          </div>
-        </article>
-
-        <!-- Project 2: CampusCircle -->
+        <!-- Project 1: CampusCircle -->
         <article id="project-campuscircle" class="project-card">
           <div class="project-header">
             <h3 class="project-title">
@@ -358,7 +325,7 @@
           </div>
         </article>
 
-        <!-- Project 3: CliniqueAI -->
+        <!-- Project 2: CliniqueAI -->
         <article id="project-cliniqueai" class="project-card">
           <div class="project-header">
             <h3 class="project-title">
@@ -548,8 +515,6 @@
               <span class="skill-pill">RESTful APIs</span>
               <span class="skill-pill">Async I/O</span>
               <span class="skill-pill">Pydantic</span>
-              <span class="skill-pill">Webhooks</span>
-              <span class="skill-pill">HMAC Verification</span>
               <span class="skill-pill">Rate Limiting</span>
             </div>
           </div>

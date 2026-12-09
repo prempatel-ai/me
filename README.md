@@ -74,5 +74,5 @@ resume/
 └── assets/
     ├── favicon.svg     # Modern monogram favicon
     ├── avatar.svg      # Developer avatar illustration
-    └── projects/       # Architecture SVG banners for AgentPay, CampusCircle, CliniqueAI, RAG Lab
+    └── projects/       # Architecture SVG banners for CampusCircle, CliniqueAI, RAG Lab
 ```
